@@ -1,0 +1,1 @@
+{"crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:EPSG::3857"}},"type":"FeatureCollection","features":[{"type":"Feature","properties":{"_id":1,"description":"4Km","attaches":[]},"geometry":{"type":"LineString","coordinates":[[-6431558.209734292,-3605298.7862866134],[-6431218.455961221,-3610017.249412378]]}}]}
